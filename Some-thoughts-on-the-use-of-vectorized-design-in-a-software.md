@@ -1,0 +1,4 @@
+# FAQ
+## Sometimes the input for a function is a list, how to solve that?
+
+User input could be a list, so it could be good to offer an automatic conversion to vector format, but also offering the experienced user to send in indexed vectors(such as matrices or your own cooking). However, when designing a software you want to save stuff in objects as vectors (or matrix, array), but letting the accessors return list format as default, as those are much easier to understand for an inexperienced user. But experienced users also want an option to return the raw vector format to avoid unnecessary transformation between lists and vectors. In allelic Imbalance I have developed a system, which has an argument that is called by default return.class="list"  but can be changed to return.class="array" if the user wants to avoid the time consuming transformation.
